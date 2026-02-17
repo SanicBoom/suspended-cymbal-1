@@ -1,0 +1,33 @@
+{
+  "name": "suspended-cymbal-1",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "1_bow_13": "susCymb1_bow_13.wav",
+    "1_bow_17": "susCymb1_bow_17.wav",
+    "1_bow_20": "susCymb1_bow_20.wav",
+    "1_bow_7": "susCymb1_bow_7.wav",
+    "1_cresc_15s": "susCymb1_cresc_1.5s.wav",
+    "1_cresc_2s": "susCymb1_cresc_2s.wav",
+    "1_cresc_4s": "susCymb1_cresc_4s.wav",
+    "1_cresc_75s": "susCymb1_cresc_7.5s.wav",
+    "1_hit_bell_fff1": "susCymb1_hit_bell_fff1.wav",
+    "1_hit_bell_mf1": "susCymb1_hit_bell_mf1.wav",
+    "1_hit_bell_pp1": "susCymb1_hit_bell_pp1.wav",
+    "1_hit_f1": "susCymb1_hit_f1.wav",
+    "1_hit_fff1": "susCymb1_hit_fff1.wav",
+    "1_hit_mp1": "susCymb1_hit_mp1.wav",
+    "1_hit_pp1": "susCymb1_hit_pp1.wav",
+    "1_hit_stick_f1": "susCymb1_hit_stick_f1.wav",
+    "1_hit_stick_mp1": "susCymb1_hit_stick_mp1.wav",
+    "1_hit_stick_pp1": "susCymb1_hit_stick_pp1.wav",
+    "1_roll_f1_nloop": "susCymb1_roll_f1_nloop.wav",
+    "1_roll_f1_rel": "susCymb1_roll_f1_rel.wav",
+    "1_roll_ff2_nloop": "susCymb1_roll_ff2_nloop.wav",
+    "1_roll_ff2_rel": "susCymb1_roll_ff2_rel.wav",
+    "1_roll_mp1_nloop": "susCymb1_roll_mp1_nloop.wav",
+    "1_roll_mp1_rel": "susCymb1_roll_mp1_rel.wav",
+    "1_scrape_1": "susCymb1_scrape_1.wav"
+  }
+}
